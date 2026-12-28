@@ -1,6 +1,6 @@
 # Pig
 
-**Mini Figma in Pi. Short for Pigma.** You and your agent, one canvas. For ideas, before code. Only the beginning.
+**Mini Figma in Pi. Short for Pigma.** You and your agent, one canvas. For ideas, before code.
 
 <p align="center"><img src="assets/readme/pig.webp" width="128" alt="A pig's face in the dark, its eyes light up"></p>
 
