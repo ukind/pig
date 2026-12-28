@@ -76,6 +76,7 @@ Boards, boxes, text, auto layout, components, variables, shadows, blurs, guides.
 | --- | --- |
 | V, H | Select, move around |
 | F, R, T | Frame, box, text |
+| Pinch, two fingers | Zoom, move around |
 | Cmd+click | Pick the layer under the pointer |
 | Enter | Edit the picked text |
 | Shift+A | Auto layout |
