@@ -1,0 +1,9 @@
+{
+	"$schema": "https://pi.dev/schemas/pi-roam-plugin.schema.json",
+	"name": "forktheseguys.pig",
+	"version": "0.1.0",
+	"title": "Pig",
+	"description": "Short for Pigma: a mini Figma in Pi. You and your agent sketch screens on one canvas, as files in your project. For ideas, before code. Only the beginning.",
+	"icon": "draw",
+	"requires": ["pi.environments", "pi.files", "pi.harness", "pi.sessions", "pi.transcript"]
+}
